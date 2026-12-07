@@ -2,7 +2,7 @@
 ## Ingredients
 - Avocado
 - Creme Fraîche
-- Lemon
+- Limes
 - Salt
 ## Instructions
 
