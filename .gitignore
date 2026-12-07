@@ -1,0 +1,6 @@
+.DS_Store
+
+*.jar
+*.pyc
+__python__/
+!__python__/README.txt
